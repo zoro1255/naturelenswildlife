@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NatureLens 🌿</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌿 NatureLens</h1>
+  <p>Scan animals & plants using your camera</p>
+
+  <video id="video" autoplay playsinline></video>
+
+  <button id="captureBtn">📸 Capture</button>
+
+  <div class="modes">
+    <button id="easyBtn">Easy Mode</button>
+    <button id="advancedBtn">Advanced Mode</button>
+  </div>
+
+  <canvas id="canvas" hidden></canvas>
+
+  <div id="result">
+    <p>Result will appear here 🌱</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
